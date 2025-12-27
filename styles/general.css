@@ -1,0 +1,70 @@
+:root {
+    --primary: hsl(210, 60%, 50%);
+
+    --bg-light: hsl(0, 0%, 100%);
+    --bg-button: hsl(0, 0%, 90%);
+    --bg-dark: hsl(0, 0%, 85%);
+
+    --txt-highlight: hsl(0, 0%, 100%);
+    --txt-primary: hsl(0, 0%, 0%);
+    --txt-muted: hsl(0, 0%, 15%);
+
+    font-family: Arial;
+    font-size: clamp(8px, 3vw, 16px);
+}
+
+.dark {
+    --bg-light: hsl(0, 0%, 15%);
+    --bg-button: hsl(0, 0%, 5%);
+    --bg-dark: hsl(0, 0%, 0%);
+
+    --txt-primary: hsl(0, 0%, 100%);
+    --txt-muted: hsl(0, 0%, 70%);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: var(--bg-dark);
+}
+
+main {
+    max-width: 1200px;
+    background-color: var(--bg-light);
+    padding: 10rem 20rem;
+    border-radius: 2rem;
+}
+
+@media(width < 1000px) {
+    body {
+        height: 80vh;
+    }
+
+    main {
+        background-color: var(--bg-dark);
+        padding: initial;
+    }
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+button {
+    font-size: 1.5rem;
+    background-color: var(--bg-button);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0; /* Important for older Chrome versions */
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/menu.css">
+
+    <script src="data/menu.js" type="module" defer></script>
+</head>
+<body>
+    <main>
+        <h1 class="title">Flash Anzan</h1>
+        <ul class="menu-options">
+            <li class="menu-option"><button id="one-digit" class="active">1 digit</button></li>
+            <li class="menu-option"><button id="two-digit">2 digits</button></li>
+            <li class="menu-option"><button id="three-digit">3 digits</button></li>
+        </ul>
+        <ul class="menu-options">
+            <li class="menu-option"><button id="five-number" class="active">5 numbers</button></li>
+            <li class="menu-option"><button id="ten-number">10 numbers</button></li>
+            <li class="menu-option"><button id="fifteen-number">15 numbers</button></li>
+        </ul>
+        <div class="time-interval-container">
+            <label class="time-interval" for="time-interval">time interval:</label>
+            <input id="time-interval" class="time-interval" type="number" value="1.5">
+        </div>
+        <button class="submit">Submit</button>
+    </main>
+</body>
+</html>
